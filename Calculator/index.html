@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <h1>Scientific Calculator</h1>
+   <input type="text" class="input" placeholder="0" id="inputfield">
+  <div>
+    <button onclick="clearAll()" class="opeators">AC</button>
+    <button class="backspace">Backspace</button>
+    <button class="enter" onclick="equal('=')">Enter</button>
+  </div>
+  <div>
+    <button class="opeators">exp</button>
+    <button onclick="getvalue('7')">7</button>
+    <button onclick="getvalue('8')">8</button>
+    <button onclick="getvalue('9')">9</button>
+    <button class="opeators" onclick="getvalue('/')">/</button>
+  </div>
+  <div>
+    <button class="opeators">In</button>
+    <button onclick="getvalue('4')">4</button>
+    <button onclick="getvalue('5')">5</button>
+    <button onclick="getvalue('6')">6</button>
+    <button class="opeators" onclick="getvalue('*')">*</button>
+  </div>
+
+  <div>
+    <button class="opeators" onclick="sqrt()">sqrt</button>
+    <button onclick="getvalue('1')">1</button>
+    <button onclick="getvalue('2')">2</button>
+    <button onclick="getvalue('3')">3</button>
+    <button class="opeators" onclick="getvalue('-')">-</button>
+  </div>
+  <div>
+    <button class="opeators" onclick="sq()">sq</button>
+    <button onclick="getvalue('0')">0</button>
+    <button onclick="getvalue('.')">.</button>
+    <button>+/-</button>
+    <button class="opeators" onclick="getvalue('+')">+</button>
+  </div>
+  <div>
+    <button onclick="getvalue( '(' )">(</button>
+    <button class="opeators" onclick="tignomerticfunctioncos('cos()')">cos</button>
+    <button class="opeators" onclick="tignomerticfunctionsin('sin()')">sin</button>
+    <button class="opeators" onclick="tignomerticfunctiontan('tan()')">tan</button>
+    <button onclick="getvalue( ')' )">)</button>
+  </div>
+
+</div>
+
+    
+</body>
+<script src="app.js"></script>
+</html>
